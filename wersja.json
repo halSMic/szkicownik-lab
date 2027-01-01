@@ -1,18 +1,34 @@
 {
-  "wersja": "6.0",
+  "wersja": "6.1",
   "data": "1 stycznia 2027",
   "adres": "https://github.com/halSMic/szkicownik-lab/releases/latest",
   "nowosci": [
-    "Program jest też po angielsku: menu, elementy, ćwiczenia, przykłady, pomoc i komunikaty. Język zmienisz w Ustawieniach, w dziale „Język”.",
-    "Instalator, licencja i instrukcje w folderach są po polsku i po angielsku.",
-    "Mikser kolorów na trzech suwakach nie przeciąża już USB, gdy ustawisz jasne kolory."
+    "20 nowych przykładów, razem jest ich 60. Całe urządzenia: pianino z nagrywaniem, budzik z drzemką, sejf z pokrętłem, inteligentny dom na stronie WWW, lampka na Bluetooth, licznik rowerowy. Gry: spadające klocki, pong dla dwóch osób, skoki przez kaktusy. Układy bez procesora: zasilacz z mostkiem, lampka zmierzchowa, wskaźnik akumulatora i teleturniej.",
+    "14 nowych ćwiczeń, razem jest ich 60. Od ładowania kondensatora i łączenia rezystorów, przez kostkę do gry, miernik refleksu i wagę kuchenną, po robota jadącego po linii, pamięć z bramek i MicroPythona.",
+    "Gry mają w Przykładach osobny dział.",
+    "Przycisk ma nowy wygląd. Kolor guzika wybierzesz w panelu po prawej albo pod prawym przyciskiem myszy.",
+    "Przykład „Cztery czujniki na jednym wejściu” pokazywał czujniki w złej kolejności.",
+    "Przykład „Pulsometr z ekranem OLED” gubił uderzenia przy szybkim pulsie.",
+    "W przykładach „Serwo sterowane pokrętłem” i „Cztery czujniki…” pokrętła działają w dobrą stronę: w prawo znaczy więcej.",
+    "Kilka podpowiedzi „Wypróbuj” obiecywało coś, czego nie dało się zobaczyć. Wszystkie są teraz sprawdzone.",
+    "Programy na płytkach: polskie litery przychodzą poprawnie przez port szeregowy i Bluetooth, micros() w przerwaniu podaje chwilę zdarzenia, a random() działa też bez argumentów.",
+    "„Dlaczego nie działa?” rozumie kilka stałych zapisanych w jednym wierszu programu, a przewody na schemacie nie rozgałęziają się już na skrzyżowaniach.",
+    "Wersja angielska: poprawione napisy na wyświetlaczu w strzelnicy i program w ćwiczeniu „Zamek szyfrowy”."
   ],
   "en": {
     "data": "January 1, 2027",
     "nowosci": [
-      "The program is now also in English: menus, parts, exercises, examples, help and messages. You can change the language in Settings, in the “Language” section.",
-      "The installer, the license and the instructions in the folders are in Polish and English.",
-      "The color mixer with three sliders no longer overloads USB when you set bright colors."
+      "20 new examples, 60 in total. Complete devices: a piano with recording, an alarm clock with snooze, a safe with a dial, a smart home on a web page, a Bluetooth lamp, a bike computer. Games: falling blocks, pong for two, jumping over cacti. Circuits without a processor: a power supply with a bridge, a dusk lamp, a battery indicator and a quiz buzzer.",
+      "14 new exercises, 60 in total. From charging a capacitor and combining resistors, through dice, a reaction timer and a kitchen scale, to a line-following robot, a memory made of gates and MicroPython.",
+      "Games have their own section in Examples.",
+      "The push button has a new look. Choose the color of its cap in the panel on the right or with the right mouse button.",
+      "The “Four sensors on one input” example showed the sensors in the wrong order.",
+      "The “Heart rate monitor with an OLED” example missed beats at a fast pulse.",
+      "In the “Servo controlled by a knob” and “Four sensors…” examples the knobs turn the right way: clockwise means more.",
+      "A few “Try this” tips promised something you could not see. All of them have now been checked.",
+      "Programs on boards: letters with accents arrive correctly over the serial port and Bluetooth, micros() in an interrupt gives the time of the event, and random() also works without arguments.",
+      "“Why isn't it working?” understands several constants written on one line of a program, and wires in the schematic no longer branch at crossings.",
+      "English version: fixed the texts on the display in the shooting gallery and the program in the “Code lock” exercise."
     ]
   }
 }
