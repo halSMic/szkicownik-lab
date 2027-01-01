@@ -2,6 +2,25 @@
 
 Ten plik powstaje z `src/zmiany.js` podczas budowania.
 
+## 6.1 (1 stycznia 2027)
+
+### Nowe
+
+- 20 nowych przykładów, razem jest ich 60. Całe urządzenia: pianino z nagrywaniem, budzik z drzemką, sejf z pokrętłem, inteligentny dom na stronie WWW, lampka na Bluetooth, licznik rowerowy. Gry: spadające klocki, pong dla dwóch osób, skoki przez kaktusy. Układy bez procesora: zasilacz z mostkiem, lampka zmierzchowa, wskaźnik akumulatora i teleturniej.
+- 14 nowych ćwiczeń, razem jest ich 60. Od ładowania kondensatora i łączenia rezystorów, przez kostkę do gry, miernik refleksu i wagę kuchenną, po robota jadącego po linii, pamięć z bramek i MicroPythona.
+- Gry mają w Przykładach osobny dział.
+- Przycisk ma nowy wygląd. Kolor guzika wybierzesz w panelu po prawej albo pod prawym przyciskiem myszy.
+
+### Poprawione
+
+- Przykład „Cztery czujniki na jednym wejściu” pokazywał czujniki w złej kolejności.
+- Przykład „Pulsometr z ekranem OLED” gubił uderzenia przy szybkim pulsie.
+- W przykładach „Serwo sterowane pokrętłem” i „Cztery czujniki…” pokrętła działają w dobrą stronę: w prawo znaczy więcej.
+- Kilka podpowiedzi „Wypróbuj” obiecywało coś, czego nie dało się zobaczyć. Wszystkie są teraz sprawdzone.
+- Programy na płytkach: polskie litery przychodzą poprawnie przez port szeregowy i Bluetooth, micros() w przerwaniu podaje chwilę zdarzenia, a random() działa też bez argumentów.
+- „Dlaczego nie działa?” rozumie kilka stałych zapisanych w jednym wierszu programu, a przewody na schemacie nie rozgałęziają się już na skrzyżowaniach.
+- Wersja angielska: poprawione napisy na wyświetlaczu w strzelnicy i program w ćwiczeniu „Zamek szyfrowy”.
+
 ## 6.0 (1 stycznia 2027)
 
 ### Nowe

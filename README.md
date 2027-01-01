@@ -23,13 +23,13 @@ Potrzebny jest Windows 10 lub 11 w wersji 64-bitowej. Nową wersję instalujesz 
 - **Program na płytce:** Arduino Uno, Nano i Mega, ESP32, ESP8266 i Raspberry Pi Pico, w Arduino C++ albo MicroPythonie. Plik `.hex` dla Arduino wykonuje emulator prawdziwego procesora AVR.
 - **Pomiary:** mierniki, oscyloskop, wykresy w czasie, charakterystyki i częstotliwość, własne wzory, modele SPICE, temperatura i rozrzut elementów.
 - **Schemat i płytka drukowana:** powstają z układu, eksport do Gerbera i KiCada.
-- **Nauka:** samouczek, 46 ćwiczeń ze sprawdzaniem i 40 gotowych przykładów, w tym całe urządzenia i gry. Można też układać własne zadania i zestawy.
+- **Nauka:** samouczek, 60 ćwiczeń ze sprawdzaniem i 60 gotowych przykładów, w tym całe urządzenia i gry. Można też układać własne zadania i zestawy.
 - **Diagnoza:** przycisk „Dlaczego nie działa?” szuka przyczyny w połączeniach i w programie.
 - **Dokumenty:** instrukcja montażu krok po kroku, lista elementów i sprawozdanie do Worda.
 
-| Schemat z tego samego układu | Ćwiczenia ze sprawdzaniem |
-| --- | --- |
-| ![Widok schematu](docs/schemat.png) | ![Lista ćwiczeń](docs/cwiczenia.png) |
+| Schemat z tego samego układu | Ćwiczenia ze sprawdzaniem | Przykłady |
+| --- | --- | --- |
+| ![Widok schematu](docs/schemat.png) | ![Lista ćwiczeń](docs/cwiczenia.png) | ![Lista przykładów](docs/przyklady.png) |
 
 ## O czym warto wiedzieć
 

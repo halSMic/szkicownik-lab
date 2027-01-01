@@ -23,13 +23,13 @@ You need 64-bit Windows 10 or 11. Install a new version over the old one: your p
 - **Program on the board:** Arduino Uno, Nano and Mega, ESP32, ESP8266 and Raspberry Pi Pico, in Arduino C++ or MicroPython. An emulator of a real AVR processor runs `.hex` files for Arduino.
 - **Measurements:** meters, an oscilloscope, plots over time, characteristics and frequency response, your own formulas, SPICE models, temperature and the spread of part values.
 - **Schematic and PCB:** made from the circuit, with export to Gerber and KiCad.
-- **Learning:** a tutorial, 46 exercises that are checked for you and 40 ready examples, including complete devices and games. You can also make your own exercises and sets.
+- **Learning:** a tutorial, 60 exercises that are checked for you and 60 ready examples, including complete devices and games. You can also make your own exercises and sets.
 - **Diagnosis:** the “Why isn't it working?” button looks for the cause in the connections and in the program.
 - **Documents:** a step-by-step assembly guide, a parts list and a report for Word.
 
-| Schematic of the same circuit | Exercises that are checked for you |
-| --- | --- |
-| ![Schematic view](docs/schemat.en.png) | ![List of exercises](docs/cwiczenia.en.png) |
+| Schematic of the same circuit | Exercises that are checked for you | Examples |
+| --- | --- | --- |
+| ![Schematic view](docs/schemat.en.png) | ![List of exercises](docs/cwiczenia.en.png) | ![List of examples](docs/przyklady.en.png) |
 
 ## Good to know
 

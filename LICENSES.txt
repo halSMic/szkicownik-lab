@@ -1,4 +1,4 @@
-﻿Szkicownik Lab 6.0
+﻿Szkicownik Lab 6.1
 Author: Michał Świerczyński
 
 This version of the program is free for private individuals, for their own noncommercial use: learning, hobby and home projects.
