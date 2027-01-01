@@ -1,0 +1,14 @@
+name: Pomysł albo pytanie / Idea or question
+description: Brakuje czegoś albo coś jest niejasne. Something is missing or unclear.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: opis
+    attributes:
+      label: Co dodać, zmienić albo wyjaśnić? / What should be added, changed or explained?
+    validations:
+      required: true
+  - type: textarea
+    id: po_co
+    attributes:
+      label: Do czego to potrzebne? / What is it for?
