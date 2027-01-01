@@ -1,0 +1,27 @@
+name: Błąd / Bug
+description: Coś nie działa albo działa inaczej, niż powinno. Something doesn't work as it should.
+labels: [bug]
+body:
+  - type: textarea
+    id: opis
+    attributes:
+      label: Co się stało i co było wcześniej? / What happened, and what came before it?
+      description: Napisz po kolei, co kliknąłeś. Describe step by step what you clicked.
+    validations:
+      required: true
+  - type: textarea
+    id: powinno
+    attributes:
+      label: Co powinno się stać? / What should happen?
+  - type: input
+    id: wersja
+    attributes:
+      label: Wersja programu / Program version
+      description: 'Jest w Pomocy, w temacie „O programie i licencje”. It is in Help, under “About and licenses”.'
+    validations:
+      required: true
+  - type: textarea
+    id: plik
+    attributes:
+      label: Plik zgłoszenia / Report file
+      description: 'Kliknij ikonę dymku w programie i przeciągnij tutaj zapisany plik zip. Zgłoszenia są publiczne. Click the speech bubble icon in the program and drag the saved zip file here. Issues are public.'
