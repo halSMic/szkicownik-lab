@@ -1,0 +1,18 @@
+{
+  "wersja": "6.0",
+  "data": "1 stycznia 2027",
+  "adres": "https://github.com/halSMic/szkicownik-lab/releases/latest",
+  "nowosci": [
+    "Program jest też po angielsku: menu, elementy, ćwiczenia, przykłady, pomoc i komunikaty. Język zmienisz w Ustawieniach, w dziale „Język”.",
+    "Instalator, licencja i instrukcje w folderach są po polsku i po angielsku.",
+    "Mikser kolorów na trzech suwakach nie przeciąża już USB, gdy ustawisz jasne kolory."
+  ],
+  "en": {
+    "data": "January 1, 2027",
+    "nowosci": [
+      "The program is now also in English: menus, parts, exercises, examples, help and messages. You can change the language in Settings, in the “Language” section.",
+      "The installer, the license and the instructions in the folders are in Polish and English.",
+      "The color mixer with three sliders no longer overloads USB when you set bright colors."
+    ]
+  }
+}

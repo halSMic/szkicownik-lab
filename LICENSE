@@ -1,0 +1,142 @@
+LICENCJA PROGRAMU SZKICOWNIK LAB
+wersja 1.1, 1 stycznia 2027
+
+Copyright (c) 2026 Michał Świerczyński. Wszelkie prawa zastrzeżone.
+
+W skrócie: osoby prywatne używają tej wersji programu za darmo, na własny, niekomercyjny użytek. Szkoły, uczelnie, firmy i wszyscy inni muszą to najpierw uzgodnić z autorem.
+
+
+1. Kto może używać programu bez pytania
+
+Osoba prywatna (osoba fizyczna) może bezpłatnie pobrać, zainstalować i używać programu na własny, prywatny i niekomercyjny użytek, na przykład do własnej nauki, hobby i domowych projektów. Dotyczy to też ucznia i studenta, który sam uczy się z programem na własnym komputerze.
+
+
+2. Kiedy potrzebna jest zgoda autora
+
+Każde inne użycie wymaga wcześniejszego uzgodnienia z autorem i jego zgody na piśmie. Wystarczy wiadomość elektroniczna. Zgody wymaga w szczególności:
+
+a) używanie programu przez szkołę, uczelnię lub inną placówkę edukacyjną, w tym prowadzenie zajęć z programem i instalowanie go na komputerach placówki,
+b) używanie programu przez firmę, urząd, fundację, stowarzyszenie lub inną organizację, także wtedy, gdy nie działa ona dla zysku,
+c) używanie programu w pracy zawodowej albo w celu zarobkowym, także przez osobę prywatną,
+d) sprzedaż i wynajem programu, pobieranie opłat za dostęp do niego oraz dołączanie go do innego produktu lub usługi.
+
+O zgodę można poprosić na stronie projektu, w zakładce Issues, albo pisząc bezpośrednio do autora. Brak odpowiedzi nie oznacza zgody.
+
+
+3. Kod źródłowy
+
+Jeśli autor udostępnił kod źródłowy, osoba prywatna może go czytać, budować z niego program i zmieniać go na własny użytek opisany w punkcie 1. Autor nie ma obowiązku udostępniać kodu.
+
+
+4. Przekazywanie dalej
+
+Osoba prywatna może bezpłatnie przekazywać niezmienione kopie programu innym osobom prywatnym, razem z tą licencją i informacją o autorze. Rozpowszechnianie zmienionych wersji oraz używanie kodu w innych programach wymaga zgody autora. Nie ogranicza to funkcji serwisu GitHub, na które pozwala jego regulamin, ani wysyłania autorowi propozycji zmian.
+
+
+5. Propozycje zmian
+
+Kto wysyła autorowi zmianę w programie, oświadcza, że ma do niej prawa, i bezpłatnie pozwala autorowi bezterminowo jej używać, zmieniać ją, rozpowszechniać w programie i udzielać do niej licencji innym, także na innych warunkach i odpłatnie.
+
+
+6. Prace użytkownika
+
+Projekty, schematy, programy i dokumenty utworzone w programie należą do osoby, która je zrobiła.
+
+
+7. Składniki innych autorów
+
+Program zawiera składniki innych autorów. Mają one własne licencje, dołączone do programu, a ta licencja nie zmienia praw, które z nich wynikają.
+
+
+8. Brak gwarancji
+
+Program jest udostępniany w takim stanie, w jakim jest, bez gwarancji. Wyniki symulacji są przybliżone i nie zastępują pomiaru, noty katalogowej ani oceny bezpieczeństwa układu. Autor nie odpowiada za szkody wynikłe z używania programu, w najszerszym zakresie, na jaki pozwala prawo.
+
+
+9. Naruszenie warunków
+
+Kto naruszy warunki tej licencji, traci prawo do używania programu. Odzyskuje je, jeśli naruszenie było pierwsze i usunie je w ciągu 30 dni od wezwania autora.
+
+
+10. Kolejne wersje
+
+Ta licencja dotyczy wersji programu, z którą została dostarczona. Kolejne wersje autor może udostępniać na innych warunkach, także odpłatnie, albo wcale. Wersji pobranej na tej licencji można dalej bezpłatnie używać na jej warunkach.
+
+
+11. Postanowienia końcowe
+
+Licencja podlega prawu polskiemu. Nie ogranicza praw, których według ustawy nie można wyłączyć umową. Wiążący jest tekst polski.
+
+
+------------------------------------------------------------------------
+
+LICENSE OF SZKICOWNIK LAB
+version 1.1, January 1, 2027
+
+Translation for information only. The Polish text is binding.
+
+Copyright (c) 2026 Michał Świerczyński. All rights reserved.
+
+In short: private individuals use this version of the program for free, for their own noncommercial purposes. Schools, universities, companies and everyone else must agree it with the author first.
+
+
+1. Who may use the program without asking
+
+A private individual (a natural person) may download, install and use the program free of charge for their own private and noncommercial purposes, for example for self-study, hobby and home projects. This also applies to a pupil or student who learns with the program on their own, on their own computer.
+
+
+2. When the author's consent is needed
+
+Any other use must be agreed with the author in advance and needs the author's written consent. An electronic message is enough. Consent is needed in particular for:
+
+a) use of the program by a school, university or other educational institution, including teaching classes with the program and installing it on the institution's computers,
+b) use of the program by a company, public office, foundation, association or other organization, also when it does not operate for profit,
+c) use of the program in professional work or to earn money, also by a private individual,
+d) selling or renting the program, charging for access to it, and including it in another product or service.
+
+You can ask for consent on the project page, in the Issues tab, or by writing directly to the author. No answer does not mean consent.
+
+
+3. Source code
+
+If the author has made the source code available, a private individual may read it, build the program from it and modify it for their own use described in section 1. The author has no obligation to make the code available.
+
+
+4. Passing it on
+
+A private individual may pass on unmodified copies of the program free of charge to other private individuals, together with this license and information about the author. Distributing modified versions and using the code in other programs needs the author's consent. This does not limit the GitHub functions permitted by GitHub's terms of service, or sending proposed changes to the author.
+
+
+5. Proposed changes
+
+Whoever sends the author a change to the program declares that they hold the rights to it, and permits the author, free of charge and without a time limit, to use it, modify it, distribute it in the program and license it to others, also under different terms and for a fee.
+
+
+6. The user's work
+
+Projects, schematics, programs and documents made in the program belong to the person who made them.
+
+
+7. Components by other authors
+
+The program contains components by other authors. They have their own licenses, included with the program, and this license does not change the rights that follow from them.
+
+
+8. No warranty
+
+The program is provided as it is, without warranty. Simulation results are approximate and do not replace a measurement, a datasheet or a safety assessment of a circuit. The author is not liable for damage resulting from the use of the program, to the fullest extent permitted by law.
+
+
+9. Breach of the terms
+
+Whoever breaches the terms of this license loses the right to use the program. They regain it if the breach was their first one and they remedy it within 30 days of the author's notice.
+
+
+10. Later versions
+
+This license applies to the version of the program it was supplied with. The author may make later versions available under different terms, also for a fee, or not at all. A version downloaded under this license may still be used free of charge under its terms.
+
+
+11. Final provisions
+
+The license is governed by Polish law. It does not limit rights that by law cannot be excluded by agreement. The Polish text is binding.
