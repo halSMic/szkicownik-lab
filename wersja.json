@@ -1,34 +1,48 @@
 {
-  "wersja": "6.1",
-  "data": "1 stycznia 2027",
+  "wersja": "6.2",
+  "data": "2 stycznia 2027",
   "adres": "https://github.com/halSMic/szkicownik-lab/releases/latest",
   "nowosci": [
-    "20 nowych przykładów, razem jest ich 60. Całe urządzenia: pianino z nagrywaniem, budzik z drzemką, sejf z pokrętłem, inteligentny dom na stronie WWW, lampka na Bluetooth, licznik rowerowy. Gry: spadające klocki, pong dla dwóch osób, skoki przez kaktusy. Układy bez procesora: zasilacz z mostkiem, lampka zmierzchowa, wskaźnik akumulatora i teleturniej.",
-    "14 nowych ćwiczeń, razem jest ich 60. Od ładowania kondensatora i łączenia rezystorów, przez kostkę do gry, miernik refleksu i wagę kuchenną, po robota jadącego po linii, pamięć z bramek i MicroPythona.",
-    "Gry mają w Przykładach osobny dział.",
-    "Przycisk ma nowy wygląd. Kolor guzika wybierzesz w panelu po prawej albo pod prawym przyciskiem myszy.",
-    "Przykład „Cztery czujniki na jednym wejściu” pokazywał czujniki w złej kolejności.",
-    "Przykład „Pulsometr z ekranem OLED” gubił uderzenia przy szybkim pulsie.",
-    "W przykładach „Serwo sterowane pokrętłem” i „Cztery czujniki…” pokrętła działają w dobrą stronę: w prawo znaczy więcej.",
-    "Kilka podpowiedzi „Wypróbuj” obiecywało coś, czego nie dało się zobaczyć. Wszystkie są teraz sprawdzone.",
-    "Programy na płytkach: polskie litery przychodzą poprawnie przez port szeregowy i Bluetooth, micros() w przerwaniu podaje chwilę zdarzenia, a random() działa też bez argumentów.",
-    "„Dlaczego nie działa?” rozumie kilka stałych zapisanych w jednym wierszu programu, a przewody na schemacie nie rozgałęziają się już na skrzyżowaniach.",
-    "Wersja angielska: poprawione napisy na wyświetlaczu w strzelnicy i program w ćwiczeniu „Zamek szyfrowy”."
+    "Własne płytki wróciły. Wczytaj zdjęcie, a program sam znajdzie krawędzie, otwory, pola SMD i ścieżki. Czyta też czarno-białe rysunki ścieżek i płytki uniwersalne.",
+    "Elementy SMD na własnej płytce: kliknij puste pola i wybierz rezystor, kondensator, diodę, LED RGB, tranzystor albo układ scalony. Od razu działają w symulacji.",
+    "Program krok po kroku: zatrzymujesz go w wybranej linii, przechodzisz po jednej instrukcji i widzisz wartości zmiennych oraz stan pinów. Działa w C++ i w MicroPythonie.",
+    "Karta „Komunikacja” pokazuje, co płytka wysyła i odbiera przez I2C, SPI i port szeregowy, i podpowiada, dlaczego moduł nie odpowiada.",
+    "Aktualizacja jednym kliknięciem: następną wersję program sam pobierze, sprawdzi i zainstaluje, a potem otworzy się z tym samym projektem.",
+    "Nowa płytka micro:bit V2 z wyświetlaczem, przyciskami, czujnikami, głośnikiem i radiem.",
+    "Nowe moduły: GPS, Bluetooth HC-05, odtwarzacz MP3, czujnik gestów, pola dotykowe, ekran Nokia 5110, ekspander na 16 pinów, czujniki nacisku, ugięcia, obrotów i wstrząsów, serwo ciągłe, klawiatury 3×4 i 1×4, tyrystor i triak.",
+    "Prawie 30 nowych tranzystorów, diod, stabilizatorów i układów logicznych, między innymi CD4013, CD4026 i CD4060.",
+    "14 nowych przykładów i 7 nowych ćwiczeń: prędkościomierz GPS, dotykowe pianino, samochodzik sterowany z telefonu, chwytak, który czuje nacisk, włącznik na jeden przycisk i inne.",
+    "Szybkie dodawanie: kliknij dwa razy puste miejsce na stole albo naciśnij E i wpisz nazwę elementu. Działają też nazwy potoczne, na przykład opornik i głośnik.",
+    "Edytor płytek jest dużo prostszy: cztery narzędzia na wierzchu, a rzadziej używane pod przyciskiem „Więcej”.",
+    "Ćwiczenia mają wyszukiwarkę, a zadania z Wi-Fi, radiem i Pythonem osobny rozdział. Układy logiczne na liście elementów są podzielone na bramki i resztę.",
+    "Foldery obok programu mają angielskie nazwy: Libraries, Exercises, Examples i Parts, a w nich Built-in i My own. Twoje pliki przeniosą się same przy pierwszym uruchomieniu.",
+    "Moduły na I2C i SPI potrzebują tyle czasu, co prawdziwe, więc program, który ciągle odświeża ekran, działa wolniej niż w poprzednich wersjach.",
+    "Przykład „Pulsometr z ekranem OLED” uśrednia trzy uderzenia, dzięki czemu wynik nie skacze.",
+    "Polskie litery wysyłane z jednej płytki do drugiej albo do modułu Bluetooth dochodzą bez zmian."
   ],
   "en": {
-    "data": "January 1, 2027",
+    "data": "January 2, 2027",
     "nowosci": [
-      "20 new examples, 60 in total. Complete devices: a piano with recording, an alarm clock with snooze, a safe with a dial, a smart home on a web page, a Bluetooth lamp, a bike computer. Games: falling blocks, pong for two, jumping over cacti. Circuits without a processor: a power supply with a bridge, a dusk lamp, a battery indicator and a quiz buzzer.",
-      "14 new exercises, 60 in total. From charging a capacitor and combining resistors, through dice, a reaction timer and a kitchen scale, to a line-following robot, a memory made of gates and MicroPython.",
-      "Games have their own section in Examples.",
-      "The push button has a new look. Choose the color of its cap in the panel on the right or with the right mouse button.",
-      "The “Four sensors on one input” example showed the sensors in the wrong order.",
-      "The “Heart rate monitor with an OLED” example missed beats at a fast pulse.",
-      "In the “Servo controlled by a knob” and “Four sensors…” examples the knobs turn the right way: clockwise means more.",
-      "A few “Try this” tips promised something you could not see. All of them have now been checked.",
-      "Programs on boards: letters with accents arrive correctly over the serial port and Bluetooth, micros() in an interrupt gives the time of the event, and random() also works without arguments.",
-      "“Why isn't it working?” understands several constants written on one line of a program, and wires in the schematic no longer branch at crossings.",
-      "English version: fixed the texts on the display in the shooting gallery and the program in the “Code lock” exercise."
+      "Custom boards are back. Load a photo and the app finds the edges, holes, SMD pads and tracks by itself. It also reads black-and-white track drawings and perfboards.",
+      "SMD parts on a custom board: click empty pads and choose a resistor, capacitor, diode, RGB LED, transistor or IC. They work in the simulation at once.",
+      "Step through a program: stop it at a chosen line, go one instruction at a time and see the values of variables and the state of pins. It works in C++ and in MicroPython.",
+      "The “Communication” tab shows what the board sends and receives over I2C, SPI and the serial port, and suggests why a module does not answer.",
+      "One-click updates: the program downloads, checks and installs the next version by itself, and then opens with the same project.",
+      "New micro:bit V2 board with its display, buttons, sensors, speaker and radio.",
+      "New modules: GPS, Bluetooth HC-05, MP3 player, gesture sensor, touch pads, Nokia 5110 screen, 16-pin expander, force, flex, speed and vibration sensors, continuous servo, 3×4 and 1×4 keypads, thyristor and triac.",
+      "Almost 30 new transistors, diodes, regulators and logic ICs, including the CD4013, CD4026 and CD4060.",
+      "14 new examples and 7 new exercises: a GPS speedometer, a touch piano, a car driven from a phone, a gripper that feels pressure, a one-button switch and more.",
+      "Quick add: double-click an empty spot in the workspace or press E and type a part name. Everyday names work too, such as speaker and screen.",
+      "The board editor is much simpler: four tools up front, with the less common ones under “More”.",
+      "Exercises have a search box, and the Wi-Fi, radio and Python tasks have their own chapter. Logic ICs in the parts list are split into gates and the rest.",
+      "The folders next to the program have English names: Libraries, Exercises, Examples and Parts, with Built-in and My own inside. Your files move there by themselves at the first start.",
+      "I2C and SPI modules take as much time as real ones, so a program that keeps refreshing a screen runs slower than in earlier versions.",
+      "The “Heart rate monitor with an OLED” example averages three beats, so the result does not jump.",
+      "Accented letters sent from one board to another or to a Bluetooth module arrive unchanged."
     ]
+  },
+  "instalator": {
+    "rozmiar": 2674640,
+    "sha256": "b671fcc3a3b488fd4025fa160f74d55e1d5fb4dd1e3c0219a6d95cc4433452cc"
   }
 }
