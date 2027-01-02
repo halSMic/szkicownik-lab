@@ -1,15 +1,49 @@
-<p align="center"><img src="docs/ikona.svg" width="96" alt=""></p>
-<h1 align="center">Szkicownik Lab</h1>
-<p align="center">Symulator elektroniki dla Windows, po polsku i angielsku. Działa bez internetu.</p>
-<p align="center"><b>Polski</b> · <a href="README.en.md">English</a></p>
-
-![Okno programu: wąż na matrycy LED sterowanej przez Arduino Uno](docs/okno.png)
+<img src="docs/naglowek.svg" width="100%" alt="Szkicownik Lab, symulator elektroniki dla Windows">
 
 Budujesz układ na ekranie, piszesz program na Arduino, ESP32 albo Raspberry Pi Pico i od razu widzisz, co się dzieje. Program powstał z myślą o samodzielnej nauce i o sprawdzeniu układu, zanim zaczniesz lutować.
 
+<a href="https://github.com/halSMic/szkicownik-lab/releases/latest"><img src="docs/pobierz.svg" height="44" alt="Pobierz dla Windows"></a>
+
+**Polski** | [English](README.en.md)
+
+![Okno programu: wąż na matrycy LED sterowanej przez Arduino Uno](docs/okno.png)
+
+## Jeden układ, sześć widoków
+
+Pokrętło zmienia jasność diody. Na obrazkach jest cały czas ten sam układ, od przewodów po gotową płytkę.
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="docs/w-uklad.png" width="100%" alt="Arduino Uno, płytka stykowa, dioda i potencjometr"><br><b>Układ</b><br>Płytki stykowe, elementy, układy scalone, czujniki, silniki i wyświetlacze. Przewody program może ułożyć sam.</td>
+    <td width="50%" valign="top"><img src="docs/w-program.png" width="100%" alt="Edytor programu i monitor portu szeregowego"><br><b>Program</b><br>Arduino Uno, Nano i Mega, ESP32, ESP8266 i Raspberry Pi Pico, w Arduino C++ albo MicroPythonie.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="docs/w-pomiar.png" width="100%" alt="Oscyloskop pokazuje impulsy PWM"><br><b>Pomiary</b><br>Mierniki, oscyloskop, wykresy w czasie, charakterystyki i częstotliwość.</td>
+    <td width="50%" valign="top"><img src="docs/w-schemat.png" width="100%" alt="Schemat z napięciami i prądami"><br><b>Schemat</b><br>Powstaje z układu i pokazuje napięcia oraz prądy.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="docs/w-plytka.png" width="100%" alt="Projekt płytki drukowanej"><br><b>Płytka drukowana</b><br>Też powstaje z układu. Zapiszesz ją do Gerbera albo KiCada.</td>
+    <td width="50%" valign="top"><img src="docs/w-montaz.png" width="100%" alt="Instrukcja montażu, krok 8 z 12"><br><b>Montaż</b><br>Instrukcja krok po kroku: co wziąć i w który otwór włożyć.</td>
+  </tr>
+</table>
+
+## Nauka i szukanie błędów
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="docs/cwiczenia.png" width="100%" alt="Lista ćwiczeń"><br><b>60 ćwiczeń</b><br>Od pierwszej diody. Program sam sprawdza rozwiązanie.</td>
+    <td width="50%" valign="top"><img src="docs/przyklady.png" width="100%" alt="Lista przykładów"><br><b>60 gotowych przykładów</b><br>W tym całe urządzenia i gry. Każdy możesz zmienić.</td>
+  </tr>
+</table>
+
+- **Dlaczego nie działa?** Ten przycisk szuka przyczyny w połączeniach i w programie.
+- **Samouczek** pokazuje program przy pierwszym uruchomieniu. Możesz też układać własne zadania i zestawy.
+- **Dokumenty:** lista elementów i sprawozdanie do Worda.
+- **Dla dociekliwych:** własne wzory na wykresach, modele SPICE, temperatura i rozrzut elementów. Plik `.hex` dla Arduino wykonuje emulator prawdziwego procesora AVR.
+
 ## Pobieranie
 
-1. Wejdź na stronę [ostatniego wydania](../../releases/latest) i pobierz `Szkicownik_Lab.zip`.
+1. Ze strony [ostatniego wydania](../../releases/latest) pobierz `Szkicownik_Lab.zip`.
 2. Rozpakuj archiwum i uruchom **Instalator Szkicownik Lab.exe**. Nie potrzebujesz uprawnień administratora.
 3. Windows może pokazać okno „System Windows ochronił ten komputer”, bo program nie ma płatnego podpisu cyfrowego. Kliknij **Więcej informacji**, a potem **Uruchom mimo to**. Rób tak tylko z plikiem pobranym z tego repozytorium.
 
@@ -17,23 +51,11 @@ Przy pierwszym uruchomieniu program jest w języku systemu: polskim albo angiels
 
 Potrzebny jest Windows 10 lub 11 w wersji 64-bitowej. Nową wersję instalujesz na starą, a projekty i własne pliki zostają.
 
-## Co potrafi
-
-- **Układ na stole:** płytki stykowe, elementy, układy scalone, czujniki, silniki i wyświetlacze. Przewody program może ułożyć sam.
-- **Program na płytce:** Arduino Uno, Nano i Mega, ESP32, ESP8266 i Raspberry Pi Pico, w Arduino C++ albo MicroPythonie. Plik `.hex` dla Arduino wykonuje emulator prawdziwego procesora AVR.
-- **Pomiary:** mierniki, oscyloskop, wykresy w czasie, charakterystyki i częstotliwość, własne wzory, modele SPICE, temperatura i rozrzut elementów.
-- **Schemat i płytka drukowana:** powstają z układu, eksport do Gerbera i KiCada.
-- **Nauka:** samouczek, 60 ćwiczeń ze sprawdzaniem i 60 gotowych przykładów, w tym całe urządzenia i gry. Można też układać własne zadania i zestawy.
-- **Diagnoza:** przycisk „Dlaczego nie działa?” szuka przyczyny w połączeniach i w programie.
-- **Dokumenty:** instrukcja montażu krok po kroku, lista elementów i sprawozdanie do Worda.
-
-| Schemat z tego samego układu | Ćwiczenia ze sprawdzaniem | Przykłady |
-| --- | --- | --- |
-| ![Widok schematu](docs/schemat.png) | ![Lista ćwiczeń](docs/cwiczenia.png) | ![Lista przykładów](docs/przyklady.png) |
-
 ## O czym warto wiedzieć
 
-- Wyniki są przybliżone. Program służy do nauki i nie zastępuje pomiaru ani noty katalogowej. Nie projektuj w nim układów na 230 V.
+> [!WARNING]
+> Wyniki są przybliżone. Program służy do nauki i nie zastępuje pomiaru ani noty katalogowej. Nie projektuj w nim układów na 230 V.
+
 - ESP32, ESP8266 i Pico działają w uproszczonym środowisku, więc nie każda biblioteka się uruchomi.
 - Wi-Fi, MQTT i Bluetooth są udawane. Nic nie wychodzi poza komputer.
 - Raz dziennie program sprawdza na GitHubie, czy jest nowa wersja. Możesz to wyłączyć w Ustawieniach. Bez internetu działa tak samo.
@@ -45,9 +67,13 @@ W programie kliknij ikonę dymku w prawym górnym rogu. Program zapisze jeden pl
 
 ## Licencja
 
-Ta wersja programu jest **bezpłatna dla osób prywatnych**, na własny, niekomercyjny użytek: do nauki, hobby i domowych projektów.
+| Kto | Na jakich zasadach |
+| --- | --- |
+| Osoby prywatne | **Za darmo**, na własny, niekomercyjny użytek: do nauki, hobby i domowych projektów |
+| Szkoły, uczelnie, firmy i inne organizacje | Po wcześniejszym uzgodnieniu z autorem |
+| Prowadzenie zajęć, praca zawodowa, zarabianie na programie | Po wcześniejszym uzgodnieniu z autorem |
 
-**Szkoły, uczelnie, firmy i inne organizacje** muszą wcześniej uzgodnić używanie programu z autorem. To samo dotyczy prowadzenia zajęć, pracy zawodowej i zarabiania na programie. O zgodę możesz poprosić w [zgłoszeniu](../../issues).
+O zgodę możesz poprosić w [zgłoszeniu](../../issues).
 
 Niezmienione kopie możesz przekazywać za darmo innym osobom prywatnym. Kod źródłowy nie jest publiczny. Kolejne wersje mogą mieć inne warunki. To nie jest licencja open source. Obowiązuje pełny tekst z pliku [LICENSE](LICENSE).
 
