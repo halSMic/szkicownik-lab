@@ -31,8 +31,8 @@ Pokrętło zmienia jasność diody. Na obrazkach jest cały czas ten sam układ,
 
 <table>
   <tr>
-    <td width="50%" valign="top"><img src="docs/cwiczenia.png" width="100%" alt="Lista ćwiczeń"><br><b>60 ćwiczeń</b><br>Od pierwszej diody. Program sam sprawdza rozwiązanie.</td>
-    <td width="50%" valign="top"><img src="docs/przyklady.png" width="100%" alt="Lista przykładów"><br><b>60 gotowych przykładów</b><br>W tym całe urządzenia i gry. Każdy możesz zmienić.</td>
+    <td width="50%" valign="top"><img src="docs/w-cwiczenia.png" width="100%" alt="Lista ćwiczeń"><br><b>60 ćwiczeń</b><br>Od zapalenia żarówki do projektu płytki. Program sam sprawdza rozwiązanie.</td>
+    <td width="50%" valign="top"><img src="docs/w-przyklady.png" width="100%" alt="Lista przykładów"><br><b>60 gotowych przykładów</b><br>W tym całe urządzenia i gry. Każdy możesz zmienić.</td>
   </tr>
 </table>
 
@@ -53,8 +53,7 @@ Potrzebny jest Windows 10 lub 11 w wersji 64-bitowej. Nową wersję instalujesz 
 
 ## O czym warto wiedzieć
 
-> [!WARNING]
-> Wyniki są przybliżone. Program służy do nauki i nie zastępuje pomiaru ani noty katalogowej. Nie projektuj w nim układów na 230 V.
+> **Wyniki są przybliżone.** Program służy do nauki i nie zastępuje pomiaru ani noty katalogowej. Nie projektuj w nim układów na 230 V.
 
 - ESP32, ESP8266 i Pico działają w uproszczonym środowisku, więc nie każda biblioteka się uruchomi.
 - Wi-Fi, MQTT i Bluetooth są udawane. Nic nie wychodzi poza komputer.

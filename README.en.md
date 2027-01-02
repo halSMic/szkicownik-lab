@@ -31,8 +31,8 @@ A knob changes the brightness of an LED. Every picture shows the same circuit, f
 
 <table>
   <tr>
-    <td width="50%" valign="top"><img src="docs/cwiczenia.en.png" width="100%" alt="List of exercises"><br><b>60 exercises</b><br>Starting from your first LED. The program checks your solution.</td>
-    <td width="50%" valign="top"><img src="docs/przyklady.en.png" width="100%" alt="List of examples"><br><b>60 ready examples</b><br>Including complete devices and games. You can change any of them.</td>
+    <td width="50%" valign="top"><img src="docs/w-cwiczenia.en.png" width="100%" alt="List of exercises"><br><b>60 exercises</b><br>From lighting a bulb to designing a PCB. The program checks your solution.</td>
+    <td width="50%" valign="top"><img src="docs/w-przyklady.en.png" width="100%" alt="List of examples"><br><b>60 ready examples</b><br>Including complete devices and games. You can change any of them.</td>
   </tr>
 </table>
 
