@@ -15,7 +15,7 @@ Pokrętło zmienia jasność diody. Na obrazkach jest cały czas ten sam układ,
 <table>
   <tr>
     <td width="50%" valign="top"><img src="docs/w-uklad.png" width="100%" alt="Arduino Uno, płytka stykowa, dioda i potencjometr"><br><b>Układ</b><br>Płytki stykowe, elementy, układy scalone, czujniki, silniki i wyświetlacze. Przewody program może ułożyć sam.</td>
-    <td width="50%" valign="top"><img src="docs/w-program.png" width="100%" alt="Edytor programu i monitor portu szeregowego"><br><b>Program</b><br>Arduino Uno, Nano i Mega, ESP32, ESP8266 i Raspberry Pi Pico, w Arduino C++ albo MicroPythonie.</td>
+    <td width="50%" valign="top"><img src="docs/w-program.png" width="100%" alt="Edytor programu i monitor portu szeregowego"><br><b>Program</b><br>Arduino Uno, Nano i Mega, ESP32, ESP8266, Raspberry Pi Pico i micro:bit, w Arduino C++ albo MicroPythonie. Możesz przejść program krok po kroku.</td>
   </tr>
   <tr>
     <td width="50%" valign="top"><img src="docs/w-pomiar.png" width="100%" alt="Oscyloskop pokazuje impulsy PWM"><br><b>Pomiary</b><br>Mierniki, oscyloskop, wykresy w czasie, charakterystyki i częstotliwość.</td>
@@ -31,11 +31,13 @@ Pokrętło zmienia jasność diody. Na obrazkach jest cały czas ten sam układ,
 
 <table>
   <tr>
-    <td width="50%" valign="top"><img src="docs/w-cwiczenia.png" width="100%" alt="Lista ćwiczeń"><br><b>60 ćwiczeń</b><br>Od zapalenia żarówki do projektu płytki. Program sam sprawdza rozwiązanie.</td>
-    <td width="50%" valign="top"><img src="docs/w-przyklady.png" width="100%" alt="Lista przykładów"><br><b>60 gotowych przykładów</b><br>W tym całe urządzenia i gry. Każdy możesz zmienić.</td>
+    <td width="50%" valign="top"><img src="docs/w-cwiczenia.png" width="100%" alt="Lista ćwiczeń"><br><b>67 ćwiczeń</b><br>Od zapalenia żarówki do projektu płytki. Program sam sprawdza rozwiązanie.</td>
+    <td width="50%" valign="top"><img src="docs/w-przyklady.png" width="100%" alt="Lista przykładów"><br><b>74 gotowe przykłady</b><br>W tym całe urządzenia i gry. Każdy możesz zmienić.</td>
   </tr>
 </table>
 
+- **Własne płytki** narysujesz od zera albo odczytasz ze zdjęcia. Elementy SMD wstawiasz jednym kliknięciem w pole.
+- **Komunikacja:** podgląd I2C, SPI i portu szeregowego z podpowiedzią, dlaczego moduł milczy.
 - **Dlaczego nie działa?** Ten przycisk szuka przyczyny w połączeniach i w programie.
 - **Samouczek** pokazuje program przy pierwszym uruchomieniu. Możesz też układać własne zadania i zestawy.
 - **Dokumenty:** lista elementów i sprawozdanie do Worda.
@@ -57,8 +59,10 @@ Potrzebny jest Windows 10 lub 11 w wersji 64-bitowej. Nową wersję instalujesz 
 
 - ESP32, ESP8266 i Pico działają w uproszczonym środowisku, więc nie każda biblioteka się uruchomi.
 - Wi-Fi, MQTT i Bluetooth są udawane. Nic nie wychodzi poza komputer.
-- Raz dziennie program sprawdza na GitHubie, czy jest nowa wersja. Możesz to wyłączyć w Ustawieniach. Bez internetu działa tak samo.
-- Tworzenie własnych płytek jest na razie wyłączone, bo wymaga dopracowania.
+- Raz dziennie program sprawdza na GitHubie, czy jest nowa wersja. Gdy jest, zainstaluje ją po jednym kliknięciu. Sprawdzanie możesz wyłączyć w Ustawieniach. Bez internetu działa tak samo.
+- Własną płytkę program odczyta ze zdjęcia, ale na gęstych płytkach wynik trzeba poprawić.
+- micro:bit działa tylko z MicroPythonem. Nie ma programów z bloczków.
+- Twoje pliki leżą obok programu w folderach `Libraries`, `Exercises`, `Examples` i `Parts`, w podfolderach `My own`.
 
 ## Zgłaszanie błędów
 
@@ -76,7 +80,7 @@ O zgodę możesz poprosić w [zgłoszeniu](../../issues).
 
 Niezmienione kopie możesz przekazywać za darmo innym osobom prywatnym. Kod źródłowy nie jest publiczny. Kolejne wersje mogą mieć inne warunki. To nie jest licencja open source. Obowiązuje pełny tekst z pliku [LICENSE](LICENSE).
 
-Składniki innych autorów mają własne licencje, w pliku [LICENCJE.txt](LICENCJE.txt): emulator AVR [avr8js](https://github.com/wokwi/avr8js) (MIT), czcionka Barlow Semi Condensed (SIL OFL 1.1), WebView2 Loader firmy Microsoft (BSD) i biblioteka uruchomieniowa mingw-w64 (ZPL 2.1).
+Składniki innych autorów mają własne licencje, w pliku [LICENCJE.txt](LICENCJE.txt): emulator AVR [avr8js](https://github.com/wokwi/avr8js) (MIT), czcionka Barlow Semi Condensed (SIL OFL 1.1), czcionka, obrazki i melodie micro:bita od BBC, Lancaster University i autorów MicroPythona (MIT), WebView2 Loader firmy Microsoft (BSD) i biblioteka uruchomieniowa mingw-w64 (ZPL 2.1).
 
 Nazwy Arduino, Raspberry Pi, ESP32 i inne należą do ich właścicieli. Program nie jest z nimi związany.
 

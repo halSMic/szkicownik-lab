@@ -15,7 +15,7 @@ A knob changes the brightness of an LED. Every picture shows the same circuit, f
 <table>
   <tr>
     <td width="50%" valign="top"><img src="docs/w-uklad.en.png" width="100%" alt="Arduino Uno, a breadboard, an LED and a potentiometer"><br><b>Circuit</b><br>Breadboards, components, ICs, sensors, motors and displays. The program can arrange the wires by itself.</td>
-    <td width="50%" valign="top"><img src="docs/w-program.en.png" width="100%" alt="Program editor and serial monitor"><br><b>Program</b><br>Arduino Uno, Nano and Mega, ESP32, ESP8266 and Raspberry Pi Pico, in Arduino C++ or MicroPython.</td>
+    <td width="50%" valign="top"><img src="docs/w-program.en.png" width="100%" alt="Program editor and serial monitor"><br><b>Program</b><br>Arduino Uno, Nano and Mega, ESP32, ESP8266, Raspberry Pi Pico and micro:bit, in Arduino C++ or MicroPython. You can go through the program step by step.</td>
   </tr>
   <tr>
     <td width="50%" valign="top"><img src="docs/w-pomiar.en.png" width="100%" alt="Oscilloscope showing PWM pulses"><br><b>Measurements</b><br>Meters, an oscilloscope, plots over time, characteristics and frequency response.</td>
@@ -31,11 +31,13 @@ A knob changes the brightness of an LED. Every picture shows the same circuit, f
 
 <table>
   <tr>
-    <td width="50%" valign="top"><img src="docs/w-cwiczenia.en.png" width="100%" alt="List of exercises"><br><b>60 exercises</b><br>From lighting a bulb to designing a PCB. The program checks your solution.</td>
-    <td width="50%" valign="top"><img src="docs/w-przyklady.en.png" width="100%" alt="List of examples"><br><b>60 ready examples</b><br>Including complete devices and games. You can change any of them.</td>
+    <td width="50%" valign="top"><img src="docs/w-cwiczenia.en.png" width="100%" alt="List of exercises"><br><b>67 exercises</b><br>From lighting a bulb to designing a PCB. The program checks your solution.</td>
+    <td width="50%" valign="top"><img src="docs/w-przyklady.en.png" width="100%" alt="List of examples"><br><b>74 ready examples</b><br>Including complete devices and games. You can change any of them.</td>
   </tr>
 </table>
 
+- **Custom boards** can be drawn from scratch or read from a photo. You place SMD parts with one click on a pad.
+- **Communication:** a view of I2C, SPI and the serial port, with a hint why a module is silent.
 - **Why isn't it working?** This button looks for the cause in the connections and in the program.
 - **A tutorial** shows you around on the first start. You can also make your own exercises and sets.
 - **Documents:** a parts list and a report for Word.
@@ -58,9 +60,10 @@ You need 64-bit Windows 10 or 11. Install a new version over the old one: your p
 
 - The ESP32, ESP8266 and Pico run in a simplified environment, so not every library will run.
 - Wi-Fi, MQTT and Bluetooth are simulated. Nothing leaves your computer.
-- Once a day the program checks GitHub for a new version. You can turn this off in Settings. It works the same without the internet.
-- Creating custom boards is turned off for now, because it needs more work.
-- The folders next to the program have Polish names: `Biblioteki` (libraries), `Zadania` (exercises), `Przykłady` (examples), `Elementy` (parts) and `Własne` (your own).
+- Once a day the program checks GitHub for a new version. When there is one, it installs it after one click. You can turn the check off in Settings. It works the same without the internet.
+- The program can read your own board from a photo, but on dense boards the result needs correcting.
+- The micro:bit works only with MicroPython. There are no block programs.
+- Your files are next to the program in the `Libraries`, `Exercises`, `Examples` and `Parts` folders, in the `My own` subfolders.
 
 ## Reporting bugs
 
@@ -78,7 +81,7 @@ You can ask for consent in an [issue](../../issues).
 
 You may pass on unmodified copies free of charge to other private individuals. The source code is not public. Later versions may have different terms. This is not an open source license. The full text in the [LICENSE](LICENSE) file applies: the Polish text is binding and an English translation follows it.
 
-Components by other authors have their own licenses, in the [LICENSES.txt](LICENSES.txt) file: the AVR emulator [avr8js](https://github.com/wokwi/avr8js) (MIT), the Barlow Semi Condensed font (SIL OFL 1.1), Microsoft's WebView2 Loader (BSD) and the mingw-w64 runtime library (ZPL 2.1).
+Components by other authors have their own licenses, in the [LICENSES.txt](LICENSES.txt) file: the AVR emulator [avr8js](https://github.com/wokwi/avr8js) (MIT), the Barlow Semi Condensed font (SIL OFL 1.1), the micro:bit font, images and tunes by the BBC, Lancaster University and the MicroPython authors (MIT), Microsoft's WebView2 Loader (BSD) and the mingw-w64 runtime library (ZPL 2.1).
 
 The names Arduino, Raspberry Pi, ESP32 and others belong to their owners. The program is not affiliated with them.
 
